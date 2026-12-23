@@ -1,0 +1,32 @@
+name: swivel-spatracker
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - torch==2.4.1+cu124
+      - torchvision==0.19.1+cu124
+      - xformers==0.0.28
+      - numpy==2.4.4
+      - scipy==1.17.1
+      - opencv-python-headless==5.0.0.93
+      - pillow==11.3.0
+      - decord==0.6.0
+      - einops==0.8.2
+      - easydict==1.13
+      - timm==1.0.27
+      - kornia==0.8.1
+      - pycolmap==3.11.1
+      - pyceres==2.4
+      - jaxtyping==0.3.11
+      - matplotlib==3.11.0
+      - moviepy==1.0.0
+      - flow-vis==0.1
+      - scikit-learn==1.9.0
+      - omegaconf==2.3.1
+      - huggingface_hub==1.22.0
+      - safetensors==0.8.0
+      - transformers==5.13.0
+      - utils3d @ git+https://github.com/EasternJournalist/utils3d.git@d3a577acf0a9ad7e513a1416449a07b6f47d967f
+      - segment_anything @ git+https://github.com/facebookresearch/segment-anything.git@dca509fe793f601edb92606367a655c15ac00fdf

@@ -1,0 +1,15 @@
+diff --git a/models/SpaTrackV2/models/SpaTrack.py b/models/SpaTrackV2/models/SpaTrack.py
+--- a/models/SpaTrackV2/models/SpaTrack.py
++++ b/models/SpaTrackV2/models/SpaTrack.py
+@@ -615,7 +615,10 @@ class SpaTrack2(nn.Module, PyTorchModelHubMixin):
+                     # adjust the query with uncertainty
+                     if (full_point==False) and (overlap_d is None):
+                         pts_q_unc = sample_features5d(unc_metric[None], pts_q).squeeze()
+-                        pts_q = pts_q[:,:,pts_q_unc>0.5,:]
++                        _mask = pts_q_unc > 0.5
++                        if _mask.sum() == 0:
++                            _mask = torch.ones_like(_mask)
++                        pts_q = pts_q[:,:,_mask,:]
+                         if (pts_q_unc<0.5).sum() > 0:
+                             # pad the query points
+                             pad_num = pts_q_unc.shape[0] - pts_q.shape[2]

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+checkpoints/
+third_party/
+.claude/
+.DS_Store
