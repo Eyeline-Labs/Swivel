@@ -1,6 +1,6 @@
 # Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos
 
-[Paper](https://arxiv.org/abs/2612.36404) | [Project Page](https://eyeline-labs.github.io/Swivel) | [Model](https://huggingface.co/ziyc/Swivel)
+[Paper](https://arxiv.org/abs/2612.36404) | [Project Page](https://eyeline-labs.github.io/Swivel) | [Model](https://huggingface.co/Eyeline-Labs/Swivel)
 
 [Ziyu Chen](https://ziyc.github.io/)<sup>1,2†</sup>, [Yuancheng Xu](https://yuancheng-xu.github.io/)<sup>1</sup>, [Haoyue Xiao]()<sup>1,2†</sup>, [Ryan Burgert](https://ryanndagreat.github.io/)<sup>1</sup>, [Lvmin Zhang](https://lvminzhang.com/)<sup>2</sup>, [Yash Kant](https://yashkant.github.io/)<sup>1</sup>, [Chih-Hao Lin](https://chih-hao-lin.github.io/)<sup>1,3†</sup>, [Wei-Lin Hsiao]()<sup>1</sup>, [Yanyu Li]()<sup>1</sup>, [Paul Debevec](https://www.pauldebevec.com/)<sup>1</sup>, [Jiajun Wu](https://jiajunwu.com/)<sup>2</sup>, [Ning Yu](https://ningyu1991.github.io/)<sup>1</sup> <br/>
 <sup>1</sup>Netflix, <sup>2</sup>Stanford University, <sup>3</sup>UIUC <br/>
@@ -25,7 +25,7 @@ bash setup/install.sh                # conda environments + SAM 3D Body and Spat
 bash setup/download_checkpoints.sh   # public models into checkpoints/
 ```
 
-SAM 3D Body is gated on Hugging Face: request access and run `hf auth login` before downloading. The [Swivel checkpoint](https://huggingface.co/ziyc/Swivel) and its examples go to `checkpoints/swivel/`.
+SAM 3D Body is gated on Hugging Face: request access and run `hf auth login` before downloading. The [Swivel checkpoint](https://huggingface.co/Eyeline-Labs/Swivel) and its examples go to `checkpoints/swivel/`.
 
 Tested on Linux with one NVIDIA H200. Generation needs about 40 GB of GPU memory and 70 GB of CPU memory.
 
